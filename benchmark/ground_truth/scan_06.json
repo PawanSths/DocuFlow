@@ -1,0 +1,51 @@
+{
+  "id": "scan_06",
+  "file": "scan_06.pdf",
+  "layout": "modern",
+  "scanned": true,
+  "source": "inv_006",
+  "formats": {
+    "date": "dmy",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "A/2026/11786",
+    "invoice_date": "2026-03-06",
+    "due_date": null,
+    "currency": "EUR",
+    "purchase_order_number": null,
+    "supplier_name": "Sauer Pohl GmbH",
+    "supplier_address": "Ingelore-Etzold-Stra\u00dfe 36, Heiligenstadt 75529",
+    "supplier_tax_id": null,
+    "supplier_email": "billing@rogge.org",
+    "supplier_phone": null,
+    "buyer_name": "Howell, Cohen and Smith",
+    "buyer_address": "4075 Seth Spur, North Joel 36262",
+    "buyer_tax_id": null,
+    "subtotal": "909.14",
+    "discount": null,
+    "tax_rate": "18.00",
+    "tax_amount": "163.65",
+    "other_charges": null,
+    "total_amount": "1072.79",
+    "amount_due": null,
+    "payment_terms": "Net 45",
+    "bank_details": null
+  },
+  "line_items": [
+    {
+      "description": "Office chair",
+      "quantity": "20.00",
+      "unit_price": "37.68",
+      "tax_amount": "135.65",
+      "line_total": "753.60"
+    },
+    {
+      "description": "Domain renewal",
+      "quantity": "2.00",
+      "unit_price": "77.77",
+      "tax_amount": "28.00",
+      "line_total": "155.54"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "inv_007",
+  "file": "inv_007.pdf",
+  "layout": "compact",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "iso",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "A/2026/35776",
+    "invoice_date": "2026-01-09",
+    "due_date": "2026-02-23",
+    "currency": "EUR",
+    "purchase_order_number": null,
+    "supplier_name": "Gertz",
+    "supplier_address": "Zobelstr. 25, Eisleben 55229",
+    "supplier_tax_id": "DE141680366",
+    "supplier_email": null,
+    "supplier_phone": "+77 331 9345680",
+    "buyer_name": "Bush, Weber and Hernandez",
+    "buyer_address": "4103 Gillespie Mill Suite 184, New Gary 11404",
+    "buyer_tax_id": "DE271314453",
+    "subtotal": "16909.68",
+    "discount": null,
+    "tax_rate": null,
+    "tax_amount": null,
+    "other_charges": null,
+    "total_amount": "16909.68",
+    "amount_due": null,
+    "payment_terms": "Due on receipt",
+    "bank_details": null
+  },
+  "line_items": [
+    {
+      "description": "Laptop stand",
+      "quantity": "12.00",
+      "unit_price": "291.80",
+      "tax_amount": null,
+      "line_total": "3501.60"
+    },
+    {
+      "description": "Office chair",
+      "quantity": "10.00",
+      "unit_price": "480.66",
+      "tax_amount": null,
+      "line_total": "4806.60"
+    },
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "2.00",
+      "unit_price": "142.77",
+      "tax_amount": null,
+      "line_total": "285.54"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "2.50",
+      "unit_price": "88.66",
+      "tax_amount": null,
+      "line_total": "221.65"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "5.00",
+      "unit_price": "381.32",
+      "tax_amount": null,
+      "line_total": "1906.60"
+    },
+    {
+      "description": "A4 copier paper, box",
+      "quantity": "7.50",
+      "unit_price": "151.81",
+      "tax_amount": null,
+      "line_total": "1138.58"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "2.00",
+      "unit_price": "349.81",
+      "tax_amount": null,
+      "line_total": "699.62"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "2.00",
+      "unit_price": "30.60",
+      "tax_amount": null,
+      "line_total": "61.20"
+    },
+    {
+      "description": "Security audit",
+      "quantity": "7.50",
+      "unit_price": "457.74",
+      "tax_amount": null,
+      "line_total": "3433.05"
+    },
+    {
+      "description": "A4 copier paper, box",
+      "quantity": "4.00",
+      "unit_price": "213.81",
+      "tax_amount": null,
+      "line_total": "855.24"
+    }
+  ]
+}

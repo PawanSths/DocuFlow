@@ -1,0 +1,121 @@
+{
+  "id": "inv_011",
+  "file": "inv_011.pdf",
+  "layout": "compact",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "us_long",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "INV-2026-25322",
+    "invoice_date": "2026-03-04",
+    "due_date": "2026-04-18",
+    "currency": "GBP",
+    "purchase_order_number": "PO-72803",
+    "supplier_name": "Saunders PLC",
+    "supplier_address": "8 Clayton Neck, West Saramouth M0 9NY",
+    "supplier_tax_id": "GB133419292",
+    "supplier_email": null,
+    "supplier_phone": "+35 389 4615828",
+    "buyer_name": "Guzman-Watts",
+    "buyer_address": "676 Jody Pine Apt. 199, Kimbury 88366",
+    "buyer_tax_id": null,
+    "subtotal": "14379.62",
+    "discount": null,
+    "tax_rate": "5.00",
+    "tax_amount": "718.98",
+    "other_charges": null,
+    "total_amount": "15098.60",
+    "amount_due": null,
+    "payment_terms": null,
+    "bank_details": "Account No: 96707520"
+  },
+  "line_items": [
+    {
+      "description": "Data migration",
+      "quantity": "20.00",
+      "unit_price": "257.47",
+      "tax_amount": null,
+      "line_total": "5149.40"
+    },
+    {
+      "description": "Security audit",
+      "quantity": "1.00",
+      "unit_price": "111.01",
+      "tax_amount": null,
+      "line_total": "111.01"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "4.00",
+      "unit_price": "403.12",
+      "tax_amount": null,
+      "line_total": "1612.48"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "1.50",
+      "unit_price": "292.50",
+      "tax_amount": null,
+      "line_total": "438.75"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "10.00",
+      "unit_price": "435.69",
+      "tax_amount": null,
+      "line_total": "4356.90"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "1.00",
+      "unit_price": "52.94",
+      "tax_amount": null,
+      "line_total": "52.94"
+    },
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "1.00",
+      "unit_price": "29.83",
+      "tax_amount": null,
+      "line_total": "29.83"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "1.00",
+      "unit_price": "442.44",
+      "tax_amount": null,
+      "line_total": "442.44"
+    },
+    {
+      "description": "Maintenance contract",
+      "quantity": "1.00",
+      "unit_price": "274.82",
+      "tax_amount": null,
+      "line_total": "274.82"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "5.00",
+      "unit_price": "142.37",
+      "tax_amount": null,
+      "line_total": "711.85"
+    },
+    {
+      "description": "Security audit",
+      "quantity": "1.00",
+      "unit_price": "155.20",
+      "tax_amount": null,
+      "line_total": "155.20"
+    },
+    {
+      "description": "A4 copier paper, box",
+      "quantity": "2.50",
+      "unit_price": "417.60",
+      "tax_amount": null,
+      "line_total": "1044.00"
+    }
+  ]
+}

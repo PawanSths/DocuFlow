@@ -1,0 +1,44 @@
+{
+  "id": "inv_008",
+  "file": "inv_008.pdf",
+  "layout": "european",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "dot",
+    "money": "eu"
+  },
+  "fields": {
+    "invoice_number": "INV-2026-96635",
+    "invoice_date": "2026-01-24",
+    "due_date": "2026-02-23",
+    "currency": "EUR",
+    "purchase_order_number": "PO-58540",
+    "supplier_name": "P\u00e4rtzelt",
+    "supplier_address": "Staudestr. 0, Apolda 67735",
+    "supplier_tax_id": null,
+    "supplier_email": null,
+    "supplier_phone": "+7 262 7775178",
+    "buyer_name": "Blair and Sons",
+    "buyer_address": "7813 Robinson Courts, Traceyfurt 53153",
+    "buyer_tax_id": null,
+    "subtotal": "1633.64",
+    "discount": null,
+    "tax_rate": "20.00",
+    "tax_amount": "326.73",
+    "other_charges": null,
+    "total_amount": "1960.37",
+    "amount_due": null,
+    "payment_terms": null,
+    "bank_details": null
+  },
+  "line_items": [
+    {
+      "description": "Consulting hours",
+      "quantity": "4.00",
+      "unit_price": "408.41",
+      "tax_amount": null,
+      "line_total": "1633.64"
+    }
+  ]
+}

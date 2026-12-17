@@ -1,0 +1,107 @@
+{
+  "id": "inv_019",
+  "file": "inv_019.pdf",
+  "layout": "compact",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "dmy",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "A/2026/16466",
+    "invoice_date": "2026-01-16",
+    "due_date": "2026-03-02",
+    "currency": "INR",
+    "purchase_order_number": null,
+    "supplier_name": "Chand-Nayak",
+    "supplier_address": "H.No. 277, Dhawan Street, Aligarh 925304",
+    "supplier_tax_id": null,
+    "supplier_email": null,
+    "supplier_phone": null,
+    "buyer_name": "Sharp, Howard and Aguilar",
+    "buyer_address": "138 Soto Prairie, New Staceyfort 95043",
+    "buyer_tax_id": null,
+    "subtotal": "12818.63",
+    "discount": "1281.86",
+    "tax_rate": "18.00",
+    "tax_amount": "2076.62",
+    "other_charges": null,
+    "total_amount": "13613.39",
+    "amount_due": null,
+    "payment_terms": "Net 14",
+    "bank_details": null
+  },
+  "line_items": [
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "1.50",
+      "unit_price": "9.27",
+      "tax_amount": null,
+      "line_total": "13.91"
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": "12.00",
+      "unit_price": "21.51",
+      "tax_amount": null,
+      "line_total": "258.12"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "1.00",
+      "unit_price": "451.96",
+      "tax_amount": null,
+      "line_total": "451.96"
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": "2.00",
+      "unit_price": "490.44",
+      "tax_amount": null,
+      "line_total": "980.88"
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": "1.00",
+      "unit_price": "307.85",
+      "tax_amount": null,
+      "line_total": "307.85"
+    },
+    {
+      "description": "Domain renewal",
+      "quantity": "4.00",
+      "unit_price": "300.91",
+      "tax_amount": null,
+      "line_total": "1203.64"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "12.00",
+      "unit_price": "473.72",
+      "tax_amount": null,
+      "line_total": "5684.64"
+    },
+    {
+      "description": "Domain renewal",
+      "quantity": "12.00",
+      "unit_price": "45.66",
+      "tax_amount": null,
+      "line_total": "547.92"
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": "12.00",
+      "unit_price": "90.63",
+      "tax_amount": null,
+      "line_total": "1087.56"
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": "5.00",
+      "unit_price": "456.43",
+      "tax_amount": null,
+      "line_total": "2282.15"
+    }
+  ]
+}

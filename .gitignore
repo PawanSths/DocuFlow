@@ -1,0 +1,27 @@
+# Runtime data (never commit uploaded documents or the database)
+storage/documents/*
+storage/pages/*
+!storage/documents/.gitkeep
+!storage/pages/.gitkeep
+data/*
+!data/.gitkeep
+
+# Secrets
+.env
+backend/.env
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local working notes and editor settings
+BUILD_PROMPT.md
+DOCUFLOW_PLAN.md
+LEARNING_NOTES.md
+.vscode/

@@ -1,0 +1,100 @@
+{
+  "id": "inv_010",
+  "file": "inv_010.pdf",
+  "layout": "modern",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "long",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "GX-02704",
+    "invoice_date": "2026-08-01",
+    "due_date": "2026-08-31",
+    "currency": "INR",
+    "purchase_order_number": null,
+    "supplier_name": "Aggarwal Inc",
+    "supplier_address": "77/27, Koshy Marg, Mumbai 274085",
+    "supplier_tax_id": "27AAPF579577576",
+    "supplier_email": null,
+    "supplier_phone": null,
+    "buyer_name": "Valencia Group",
+    "buyer_address": "108 Melinda Corners Suite 803, South Erik 54169",
+    "buyer_tax_id": null,
+    "subtotal": "11319.46",
+    "discount": "565.97",
+    "tax_rate": "20.00",
+    "tax_amount": "2150.70",
+    "other_charges": null,
+    "total_amount": "12904.19",
+    "amount_due": null,
+    "payment_terms": "Net 30",
+    "bank_details": null
+  },
+  "line_items": [
+    {
+      "description": "Wireless keyboard",
+      "quantity": "1.00",
+      "unit_price": "142.68",
+      "tax_amount": null,
+      "line_total": "142.68"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "1.00",
+      "unit_price": "76.85",
+      "tax_amount": null,
+      "line_total": "76.85"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "20.00",
+      "unit_price": "52.40",
+      "tax_amount": null,
+      "line_total": "1048.00"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "1.00",
+      "unit_price": "73.85",
+      "tax_amount": null,
+      "line_total": "73.85"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "1.50",
+      "unit_price": "117.67",
+      "tax_amount": null,
+      "line_total": "176.51"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "20.00",
+      "unit_price": "233.35",
+      "tax_amount": null,
+      "line_total": "4667.00"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "1.00",
+      "unit_price": "488.37",
+      "tax_amount": null,
+      "line_total": "488.37"
+    },
+    {
+      "description": "Wireless keyboard",
+      "quantity": "10.00",
+      "unit_price": "422.39",
+      "tax_amount": null,
+      "line_total": "4223.90"
+    },
+    {
+      "description": "Maintenance contract",
+      "quantity": "1.00",
+      "unit_price": "422.30",
+      "tax_amount": null,
+      "line_total": "422.30"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "inv_009",
+  "file": "inv_009.pdf",
+  "layout": "classic",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "dmy",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "202605812",
+    "invoice_date": "2026-04-23",
+    "due_date": "2026-05-23",
+    "currency": "EUR",
+    "purchase_order_number": "PO-21187",
+    "supplier_name": "S\u00f6lzer",
+    "supplier_address": "Hakan-R\u00f6mer-Gasse 7-3, Starnberg 16410",
+    "supplier_tax_id": "DE429643400",
+    "supplier_email": "billing@karz.de",
+    "supplier_phone": "+37 740 2468909",
+    "buyer_name": "Vaughn-White",
+    "buyer_address": "7095 Nathan Street, Edwardstad 70735",
+    "buyer_tax_id": null,
+    "subtotal": "8688.80",
+    "discount": null,
+    "tax_rate": "20.00",
+    "tax_amount": "1737.76",
+    "other_charges": "10.00",
+    "total_amount": "10436.56",
+    "amount_due": "10436.56",
+    "payment_terms": null,
+    "bank_details": "Account No: 90552934"
+  },
+  "line_items": [
+    {
+      "description": "Website hosting (monthly)",
+      "quantity": "4.00",
+      "unit_price": "323.74",
+      "tax_amount": null,
+      "line_total": "1294.96"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "2.00",
+      "unit_price": "295.39",
+      "tax_amount": null,
+      "line_total": "590.78"
+    },
+    {
+      "description": "Wireless keyboard",
+      "quantity": "4.00",
+      "unit_price": "144.51",
+      "tax_amount": null,
+      "line_total": "578.04"
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": "5.00",
+      "unit_price": "484.17",
+      "tax_amount": null,
+      "line_total": "2420.85"
+    },
+    {
+      "description": "Training session",
+      "quantity": "5.00",
+      "unit_price": "205.97",
+      "tax_amount": null,
+      "line_total": "1029.85"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "1.00",
+      "unit_price": "54.52",
+      "tax_amount": null,
+      "line_total": "54.52"
+    },
+    {
+      "description": "Training session",
+      "quantity": "7.50",
+      "unit_price": "329.21",
+      "tax_amount": null,
+      "line_total": "2469.08"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "1.00",
+      "unit_price": "250.72",
+      "tax_amount": null,
+      "line_total": "250.72"
+    }
+  ]
+}

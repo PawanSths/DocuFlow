@@ -1,0 +1,44 @@
+{
+  "id": "scan_05",
+  "file": "scan_05.png",
+  "layout": "classic",
+  "scanned": true,
+  "source": "inv_005",
+  "formats": {
+    "date": "dmy",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "202648842",
+    "invoice_date": "2026-01-12",
+    "due_date": "2026-02-11",
+    "currency": "INR",
+    "purchase_order_number": "PO-47590",
+    "supplier_name": "Varty-Kalita",
+    "supplier_address": "H.No. 97, Bhakta Path, Narasaraopet 240978",
+    "supplier_tax_id": null,
+    "supplier_email": "billing@mistry-kalita.com",
+    "supplier_phone": null,
+    "buyer_name": "Smith, Taylor and Wallace",
+    "buyer_address": "1269 Johnson Freeway Apt. 081, Coxbury 70873",
+    "buyer_tax_id": null,
+    "subtotal": "4166.50",
+    "discount": null,
+    "tax_rate": "5.00",
+    "tax_amount": "208.33",
+    "other_charges": "25.00",
+    "total_amount": "4399.83",
+    "amount_due": null,
+    "payment_terms": "Net 30",
+    "bank_details": null
+  },
+  "line_items": [
+    {
+      "description": "Data migration",
+      "quantity": "10.00",
+      "unit_price": "416.65",
+      "tax_amount": null,
+      "line_total": "4166.50"
+    }
+  ]
+}

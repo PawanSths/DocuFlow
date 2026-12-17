@@ -1,0 +1,86 @@
+{
+  "id": "inv_013",
+  "file": "inv_013.pdf",
+  "layout": "classic",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "iso",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "INV-2026-54574",
+    "invoice_date": "2026-03-04",
+    "due_date": "2026-03-18",
+    "currency": "GBP",
+    "purchase_order_number": null,
+    "supplier_name": "Wright LLC",
+    "supplier_address": "4 Smith Grove, Port Shaunmouth G3 9UF",
+    "supplier_tax_id": null,
+    "supplier_email": "billing@edwards.net",
+    "supplier_phone": "+83 881 4695363",
+    "buyer_name": "Cochran, Mcintyre and Harvey",
+    "buyer_address": "8727 Jennifer Overpass Apt. 970, East Kelly 74945",
+    "buyer_tax_id": null,
+    "subtotal": "16414.08",
+    "discount": "820.70",
+    "tax_rate": "20.00",
+    "tax_amount": "3118.68",
+    "other_charges": null,
+    "total_amount": "18712.06",
+    "amount_due": null,
+    "payment_terms": "Net 30",
+    "bank_details": "Account No: 83274426"
+  },
+  "line_items": [
+    {
+      "description": "Wireless keyboard",
+      "quantity": "1.00",
+      "unit_price": "37.07",
+      "tax_amount": null,
+      "line_total": "37.07"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "20.00",
+      "unit_price": "414.72",
+      "tax_amount": null,
+      "line_total": "8294.40"
+    },
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "1.00",
+      "unit_price": "121.58",
+      "tax_amount": null,
+      "line_total": "121.58"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "5.00",
+      "unit_price": "488.27",
+      "tax_amount": null,
+      "line_total": "2441.35"
+    },
+    {
+      "description": "Training session",
+      "quantity": "12.00",
+      "unit_price": "275.04",
+      "tax_amount": null,
+      "line_total": "3300.48"
+    },
+    {
+      "description": "Maintenance contract",
+      "quantity": "20.00",
+      "unit_price": "80.08",
+      "tax_amount": null,
+      "line_total": "1601.60"
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": "4.00",
+      "unit_price": "154.40",
+      "tax_amount": null,
+      "line_total": "617.60"
+    }
+  ]
+}

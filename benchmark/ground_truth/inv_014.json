@@ -1,0 +1,107 @@
+{
+  "id": "inv_014",
+  "file": "inv_014.pdf",
+  "layout": "modern",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "us_long",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "INV-2026-10305",
+    "invoice_date": "2026-02-06",
+    "due_date": "2026-03-23",
+    "currency": "GBP",
+    "purchase_order_number": null,
+    "supplier_name": "Clark-Young",
+    "supplier_address": "6 Evans Plaza, East Sarahville WV7H 4QZ",
+    "supplier_tax_id": "GB634151006",
+    "supplier_email": null,
+    "supplier_phone": null,
+    "buyer_name": "Smith, Osborne and Bailey",
+    "buyer_address": "6070 Conner Village, East Michelleton 21334",
+    "buyer_tax_id": null,
+    "subtotal": "12580.51",
+    "discount": null,
+    "tax_rate": "20.00",
+    "tax_amount": "2516.11",
+    "other_charges": "15.00",
+    "total_amount": "15111.62",
+    "amount_due": null,
+    "payment_terms": null,
+    "bank_details": "Account No: 16484724"
+  },
+  "line_items": [
+    {
+      "description": "Training session",
+      "quantity": "12.00",
+      "unit_price": "371.14",
+      "tax_amount": "890.74",
+      "line_total": "4453.68"
+    },
+    {
+      "description": "Training session",
+      "quantity": "5.00",
+      "unit_price": "245.75",
+      "tax_amount": "245.75",
+      "line_total": "1228.75"
+    },
+    {
+      "description": "Office chair",
+      "quantity": "2.50",
+      "unit_price": "311.79",
+      "tax_amount": "155.90",
+      "line_total": "779.48"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "5.00",
+      "unit_price": "310.99",
+      "tax_amount": "310.99",
+      "line_total": "1554.95"
+    },
+    {
+      "description": "Office chair",
+      "quantity": "3.00",
+      "unit_price": "244.85",
+      "tax_amount": "146.91",
+      "line_total": "734.55"
+    },
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "10.00",
+      "unit_price": "150.41",
+      "tax_amount": "300.82",
+      "line_total": "1504.10"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "3.00",
+      "unit_price": "66.20",
+      "tax_amount": "39.72",
+      "line_total": "198.60"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "2.00",
+      "unit_price": "486.49",
+      "tax_amount": "194.60",
+      "line_total": "972.98"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "1.00",
+      "unit_price": "428.22",
+      "tax_amount": "85.64",
+      "line_total": "428.22"
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": "5.00",
+      "unit_price": "145.04",
+      "tax_amount": "145.04",
+      "line_total": "725.20"
+    }
+  ]
+}

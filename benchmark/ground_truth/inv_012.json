@@ -1,0 +1,44 @@
+{
+  "id": "inv_012",
+  "file": "inv_012.pdf",
+  "layout": "european",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "dot",
+    "money": "eu"
+  },
+  "fields": {
+    "invoice_number": "083084",
+    "invoice_date": "2026-01-01",
+    "due_date": null,
+    "currency": "EUR",
+    "purchase_order_number": null,
+    "supplier_name": "Martin Beckmann KG",
+    "supplier_address": "Junkweg 6416, Prenzlau 89665",
+    "supplier_tax_id": "DE612377537",
+    "supplier_email": "billing@haase.net",
+    "supplier_phone": "+91 453 2925176",
+    "buyer_name": "Jones and Sons",
+    "buyer_address": "172 Angela Camp, Lucasside 60002",
+    "buyer_tax_id": "DE492773405",
+    "subtotal": "822.85",
+    "discount": "82.29",
+    "tax_rate": "0.00",
+    "tax_amount": "0.00",
+    "other_charges": null,
+    "total_amount": "740.56",
+    "amount_due": "740.56",
+    "payment_terms": "Net 14",
+    "bank_details": null
+  },
+  "line_items": [
+    {
+      "description": "Domain renewal",
+      "quantity": "5.00",
+      "unit_price": "164.57",
+      "tax_amount": null,
+      "line_total": "822.85"
+    }
+  ]
+}

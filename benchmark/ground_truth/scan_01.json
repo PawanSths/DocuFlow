@@ -1,0 +1,121 @@
+{
+  "id": "scan_01",
+  "file": "scan_01.png",
+  "layout": "classic",
+  "scanned": true,
+  "source": "inv_001",
+  "formats": {
+    "date": "dmy",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "INV-2026-14807",
+    "invoice_date": "2026-01-13",
+    "due_date": "2026-02-27",
+    "currency": "INR",
+    "purchase_order_number": "PO-81042",
+    "supplier_name": "Bakshi-Soni",
+    "supplier_address": "H.No. 27, Chandran Ganj, Mathura 218728",
+    "supplier_tax_id": "27AAPF101069384",
+    "supplier_email": "billing@nayar.com",
+    "supplier_phone": "+87 396 3524109",
+    "buyer_name": "Johnson-Park",
+    "buyer_address": "2731 John Springs, East Christian 65372",
+    "buyer_tax_id": null,
+    "subtotal": "16772.96",
+    "discount": null,
+    "tax_rate": "20.00",
+    "tax_amount": "3354.59",
+    "other_charges": null,
+    "total_amount": "20127.55",
+    "amount_due": null,
+    "payment_terms": "Net 14",
+    "bank_details": "Account No: 91461067"
+  },
+  "line_items": [
+    {
+      "description": "On-site support visit",
+      "quantity": "2.00",
+      "unit_price": "235.43",
+      "tax_amount": null,
+      "line_total": "470.86"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "12.00",
+      "unit_price": "417.07",
+      "tax_amount": null,
+      "line_total": "5004.84"
+    },
+    {
+      "description": "Website hosting (monthly)",
+      "quantity": "7.50",
+      "unit_price": "67.22",
+      "tax_amount": null,
+      "line_total": "504.15"
+    },
+    {
+      "description": "A4 copier paper, box",
+      "quantity": "2.00",
+      "unit_price": "103.33",
+      "tax_amount": null,
+      "line_total": "206.66"
+    },
+    {
+      "description": "Security audit",
+      "quantity": "12.00",
+      "unit_price": "109.16",
+      "tax_amount": null,
+      "line_total": "1309.92"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "5.00",
+      "unit_price": "227.97",
+      "tax_amount": null,
+      "line_total": "1139.85"
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": "5.00",
+      "unit_price": "417.08",
+      "tax_amount": null,
+      "line_total": "2085.40"
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": "10.00",
+      "unit_price": "10.38",
+      "tax_amount": null,
+      "line_total": "103.80"
+    },
+    {
+      "description": "Maintenance contract",
+      "quantity": "2.50",
+      "unit_price": "218.00",
+      "tax_amount": null,
+      "line_total": "545.00"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "5.00",
+      "unit_price": "62.07",
+      "tax_amount": null,
+      "line_total": "310.35"
+    },
+    {
+      "description": "Domain renewal",
+      "quantity": "1.00",
+      "unit_price": "27.53",
+      "tax_amount": null,
+      "line_total": "27.53"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "12.00",
+      "unit_price": "422.05",
+      "tax_amount": null,
+      "line_total": "5064.60"
+    }
+  ]
+}

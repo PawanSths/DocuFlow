@@ -1,0 +1,44 @@
+{
+  "id": "inv_015",
+  "file": "inv_015.pdf",
+  "layout": "compact",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "dmy",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "GX-76243",
+    "invoice_date": "2026-05-13",
+    "due_date": null,
+    "currency": "GBP",
+    "purchase_order_number": null,
+    "supplier_name": "Field LLC",
+    "supplier_address": "6 Peters Village, East Kayleigh E7 0JR",
+    "supplier_tax_id": null,
+    "supplier_email": "billing@lewis.biz",
+    "supplier_phone": null,
+    "buyer_name": "Alexander-Lee",
+    "buyer_address": "183 Bradley Way, Millerberg 85104",
+    "buyer_tax_id": null,
+    "subtotal": "820.44",
+    "discount": null,
+    "tax_rate": "18.00",
+    "tax_amount": "147.68",
+    "other_charges": "40.00",
+    "total_amount": "1008.12",
+    "amount_due": null,
+    "payment_terms": null,
+    "bank_details": "IBAN: GB15 9915 8493 4078 96"
+  },
+  "line_items": [
+    {
+      "description": "On-site support visit",
+      "quantity": "4.00",
+      "unit_price": "205.11",
+      "tax_amount": null,
+      "line_total": "820.44"
+    }
+  ]
+}

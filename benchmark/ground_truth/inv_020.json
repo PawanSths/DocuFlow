@@ -1,0 +1,79 @@
+{
+  "id": "inv_020",
+  "file": "inv_020.pdf",
+  "layout": "european",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "dot",
+    "money": "eu"
+  },
+  "fields": {
+    "invoice_number": "A/2026/10711",
+    "invoice_date": "2026-02-22",
+    "due_date": "2026-04-08",
+    "currency": "EUR",
+    "purchase_order_number": null,
+    "supplier_name": "Salz",
+    "supplier_address": "Gisela-Schomber-Allee 833, H\u00fcnfeld 76807",
+    "supplier_tax_id": "DE507750174",
+    "supplier_email": "billing@pruschke.de",
+    "supplier_phone": "+6 296 6963510",
+    "buyer_name": "Hale, Fowler and Cohen",
+    "buyer_address": "54855 Joy Centers, Lake Kimberlystad 32416",
+    "buyer_tax_id": null,
+    "subtotal": "4570.27",
+    "discount": null,
+    "tax_rate": "0.00",
+    "tax_amount": "0.00",
+    "other_charges": null,
+    "total_amount": "4570.27",
+    "amount_due": "4570.27",
+    "payment_terms": "Net 14",
+    "bank_details": "Account No: 71660840"
+  },
+  "line_items": [
+    {
+      "description": "Consulting hours",
+      "quantity": "4.00",
+      "unit_price": "286.40",
+      "tax_amount": null,
+      "line_total": "1145.60"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "5.00",
+      "unit_price": "49.61",
+      "tax_amount": null,
+      "line_total": "248.05"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "4.00",
+      "unit_price": "410.56",
+      "tax_amount": null,
+      "line_total": "1642.24"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "1.00",
+      "unit_price": "132.26",
+      "tax_amount": null,
+      "line_total": "132.26"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "10.00",
+      "unit_price": "22.08",
+      "tax_amount": null,
+      "line_total": "220.80"
+    },
+    {
+      "description": "Domain renewal",
+      "quantity": "4.00",
+      "unit_price": "295.33",
+      "tax_amount": null,
+      "line_total": "1181.32"
+    }
+  ]
+}

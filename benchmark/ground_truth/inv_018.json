@@ -1,0 +1,86 @@
+{
+  "id": "inv_018",
+  "file": "inv_018.pdf",
+  "layout": "modern",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "long",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "A/2026/36194",
+    "invoice_date": "2026-08-06",
+    "due_date": "2026-08-20",
+    "currency": "INR",
+    "purchase_order_number": null,
+    "supplier_name": "Banerjee-Iyer",
+    "supplier_address": "71/079\nPathak Path, Thoothukudi 220474",
+    "supplier_tax_id": "27AAPF282323287",
+    "supplier_email": "billing@dugal-atwal.org",
+    "supplier_phone": "+59 694 5240525",
+    "buyer_name": "Higgins Group",
+    "buyer_address": "20457 Moran Crossing, Port Jennifer 72491",
+    "buyer_tax_id": null,
+    "subtotal": "6916.24",
+    "discount": null,
+    "tax_rate": "5.00",
+    "tax_amount": "345.82",
+    "other_charges": null,
+    "total_amount": "7262.06",
+    "amount_due": "7262.06",
+    "payment_terms": null,
+    "bank_details": "IBAN: 2770 6732 4092 3658 77"
+  },
+  "line_items": [
+    {
+      "description": "Security audit",
+      "quantity": "3.00",
+      "unit_price": "285.67",
+      "tax_amount": "42.85",
+      "line_total": "857.01"
+    },
+    {
+      "description": "Security audit",
+      "quantity": "2.00",
+      "unit_price": "395.56",
+      "tax_amount": "39.56",
+      "line_total": "791.12"
+    },
+    {
+      "description": "Wireless keyboard",
+      "quantity": "2.50",
+      "unit_price": "64.96",
+      "tax_amount": "8.12",
+      "line_total": "162.40"
+    },
+    {
+      "description": "A4 copier paper, box",
+      "quantity": "3.00",
+      "unit_price": "94.04",
+      "tax_amount": "14.11",
+      "line_total": "282.12"
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": "5.00",
+      "unit_price": "37.85",
+      "tax_amount": "9.46",
+      "line_total": "189.25"
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": "20.00",
+      "unit_price": "185.36",
+      "tax_amount": "185.36",
+      "line_total": "3707.20"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "2.00",
+      "unit_price": "463.57",
+      "tax_amount": "46.36",
+      "line_total": "927.14"
+    }
+  ]
+}

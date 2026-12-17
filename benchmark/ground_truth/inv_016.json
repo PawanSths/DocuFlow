@@ -1,0 +1,44 @@
+{
+  "id": "inv_016",
+  "file": "inv_016.pdf",
+  "layout": "european",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "dot",
+    "money": "eu"
+  },
+  "fields": {
+    "invoice_number": "043752",
+    "invoice_date": "2026-05-23",
+    "due_date": null,
+    "currency": "EUR",
+    "purchase_order_number": null,
+    "supplier_name": "Sauer AG",
+    "supplier_address": "Jacobgasse 440, Wolfach 56419",
+    "supplier_tax_id": "DE890191796",
+    "supplier_email": null,
+    "supplier_phone": null,
+    "buyer_name": "Moore-Hernandez",
+    "buyer_address": "99405 Aguilar Drive Apt. 375, Lake Christopherville 74622",
+    "buyer_tax_id": null,
+    "subtotal": "2091.20",
+    "discount": null,
+    "tax_rate": "5.00",
+    "tax_amount": "104.56",
+    "other_charges": null,
+    "total_amount": "2195.76",
+    "amount_due": null,
+    "payment_terms": null,
+    "bank_details": "Account No: 64969404"
+  },
+  "line_items": [
+    {
+      "description": "Software licence",
+      "quantity": "20.00",
+      "unit_price": "104.56",
+      "tax_amount": null,
+      "line_total": "2091.20"
+    }
+  ]
+}

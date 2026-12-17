@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "provider": "fixture",
+    "model": "rules-v1",
+    "prompt_version": "invoice-v2",
+    "generated_at": "2026-12-16T16:05:25+00:00",
+    "dataset": "synthetic (benchmark/ground_truth)",
+    "documents": 30,
+    "subset": false,
+    "machine": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "cpu_count": 4,
+      "python": "3.12.10"
+    },
+    "cost_note": "Local providers cost 0. Gemini free tier: token counts only, no charge recorded."
+  },
+  "metrics": {
+    "documents": 30,
+    "succeeded": 30,
+    "failed": 0,
+    "field_exact_match": {
+      "correct": 444,
+      "total": 476,
+      "accuracy": 0.9328
+    },
+    "date_accuracy": {
+      "correct": 47,
+      "total": 54,
+      "accuracy": 0.8704
+    },
+    "numeric_accuracy": {
+      "correct": 134,
+      "total": 134,
+      "accuracy": 1.0
+    },
+    "text_accuracy": {
+      "correct": 263,
+      "total": 288,
+      "accuracy": 0.9132
+    },
+    "per_field": {
+      "invoice_number": {
+        "correct": 30,
+        "total": 30,
+        "accuracy": 1.0
+      },
+      "currency": {
+        "correct": 30,
+        "total": 30,
+        "accuracy": 1.0
+      },
+      "purchase_order_number": {
+        "correct": 13,
+        "total": 13,
+        "accuracy": 1.0
+      },
+      "supplier_name": {
+        "correct": 15,
+        "total": 30,
+        "accuracy": 0.5
+      },
+      "supplier_address": {
+        "correct": 20,
+        "total": 30,
+        "accuracy": 0.6667
+      },
+      "supplier_tax_id": {
+        "correct": 19,
+        "total": 19,
+        "accuracy": 1.0
+      },
+      "supplier_email": {
+        "correct": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "supplier_phone": {
+        "correct": 13,
+        "total": 13,
+        "accuracy": 1.0
+      },
+      "buyer_name": {
+        "correct": 30,
+        "total": 30,
+        "accuracy": 1.0
+      },
+      "buyer_address": {
+        "correct": 30,
+        "total": 30,
+        "accuracy": 1.0
+      },
+      "buyer_tax_id": {
+        "correct": 5,
+        "total": 5,
+        "accuracy": 1.0
+      },
+      "payment_terms": {
+        "correct": 19,
+        "total": 19,
+        "accuracy": 1.0
+      },
+      "bank_details": {
+        "correct": 19,
+        "total": 19,
+        "accuracy": 1.0
+      },
+      "invoice_date": {
+        "correct": 23,
+        "total": 30,
+        "accuracy": 0.7667
+      },
+      "due_date": {
+        "correct": 24,
+        "total": 24,
+        "accuracy": 1.0
+      },
+      "subtotal": {
+        "correct": 30,
+        "total": 30,
+        "accuracy": 1.0
+      },
+      "discount": {
+        "correct": 4,
+        "total": 4,
+        "accuracy": 1.0
+      },
+      "tax_rate": {
+        "correct": 28,
+        "total": 28,
+        "accuracy": 1.0
+      },
+      "tax_amount": {
+        "correct": 28,
+        "total": 28,
+        "accuracy": 1.0
+      },
+      "other_charges": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1.0
+      },
+      "total_amount": {
+        "correct": 30,
+        "total": 30,
+        "accuracy": 1.0
+      },
+      "amount_due": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1.0
+      }
+    },
+    "line_items": {
+      "tp": 181,
+      "pred": 181,
+      "gt": 188,
+      "precision": 1.0,
+      "recall": 0.9628,
+      "f1": 0.981
+    },
+    "schema_validity": {
+      "first_try": 30,
+      "after_retry": 0,
+      "failed": 0,
+      "first_try_rate": 1.0,
+      "valid_rate": 1.0
+    },
+    "missing_field_detection": {
+      "correct": 184,
+      "total": 184,
+      "accuracy": 1.0
+    },
+    "unsupported_value_rate": {
+      "count": 0,
+      "total": 467,
+      "rate": 0.0
+    },
+    "timing_seconds": {
+      "parse": {
+        "avg": 0.879,
+        "p95": 4.359
+      },
+      "extract": {
+        "avg": 0.001,
+        "p95": 0.015
+      },
+      "total": {
+        "avg": 0.974,
+        "p95": 4.469
+      }
+    },
+    "tokens_per_document": {
+      "prompt_avg": null,
+      "completion_avg": null
+    },
+    "groups": {
+      "digital": {
+        "correct": 356,
+        "total": 381,
+        "documents": 24,
+        "accuracy": 0.9344
+      },
+      "layout:classic": {
+        "correct": 140,
+        "total": 140,
+        "documents": 8,
+        "accuracy": 1.0
+      },
+      "layout:compact": {
+        "correct": 89,
+        "total": 104,
+        "documents": 7,
+        "accuracy": 0.8558
+      },
+      "layout:european": {
+        "correct": 108,
+        "total": 110,
+        "documents": 7,
+        "accuracy": 0.9818
+      },
+      "layout:modern": {
+        "correct": 107,
+        "total": 122,
+        "documents": 8,
+        "accuracy": 0.877
+      },
+      "scanned": {
+        "correct": 88,
+        "total": 95,
+        "documents": 6,
+        "accuracy": 0.9263
+      }
+    },
+    "per_document": [
+      {
+        "id": "inv_001",
+        "layout": "classic",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "12/12",
+        "seconds": 0.312
+      },
+      {
+        "id": "inv_002",
+        "layout": "modern",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.875,
+        "line_items_matched": "2/2",
+        "seconds": 0.172
+      },
+      {
+        "id": "inv_003",
+        "layout": "compact",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8667,
+        "line_items_matched": "12/12",
+        "seconds": 0.219
+      },
+      {
+        "id": "inv_004",
+        "layout": "european",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "7/7",
+        "seconds": 0.188
+      },
+      {
+        "id": "inv_005",
+        "layout": "classic",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "1/1",
+        "seconds": 0.156
+      },
+      {
+        "id": "inv_006",
+        "layout": "modern",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8462,
+        "line_items_matched": "2/2",
+        "seconds": 0.187
+      },
+      {
+        "id": "inv_007",
+        "layout": "compact",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8571,
+        "line_items_matched": "10/10",
+        "seconds": 0.203
+      },
+      {
+        "id": "inv_008",
+        "layout": "european",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "1/1",
+        "seconds": 0.187
+      },
+      {
+        "id": "inv_009",
+        "layout": "classic",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "8/8",
+        "seconds": 0.25
+      },
+      {
+        "id": "inv_010",
+        "layout": "modern",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8667,
+        "line_items_matched": "9/9",
+        "seconds": 0.187
+      },
+      {
+        "id": "inv_011",
+        "layout": "compact",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.875,
+        "line_items_matched": "12/12",
+        "seconds": 0.219
+      },
+      {
+        "id": "inv_012",
+        "layout": "european",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "1/1",
+        "seconds": 0.157
+      },
+      {
+        "id": "inv_013",
+        "layout": "classic",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "7/7",
+        "seconds": 0.188
+      },
+      {
+        "id": "inv_014",
+        "layout": "modern",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8667,
+        "line_items_matched": "10/10",
+        "seconds": 0.187
+      },
+      {
+        "id": "inv_015",
+        "layout": "compact",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8571,
+        "line_items_matched": "1/1",
+        "seconds": 0.156
+      },
+      {
+        "id": "inv_016",
+        "layout": "european",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "1/1",
+        "seconds": 0.156
+      },
+      {
+        "id": "inv_017",
+        "layout": "classic",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "10/10",
+        "seconds": 0.204
+      },
+      {
+        "id": "inv_018",
+        "layout": "modern",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8824,
+        "line_items_matched": "7/7",
+        "seconds": 0.203
+      },
+      {
+        "id": "inv_019",
+        "layout": "compact",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8571,
+        "line_items_matched": "10/10",
+        "seconds": 0.187
+      },
+      {
+        "id": "inv_020",
+        "layout": "european",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "6/6",
+        "seconds": 0.203
+      },
+      {
+        "id": "inv_021",
+        "layout": "classic",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "5/5",
+        "seconds": 0.187
+      },
+      {
+        "id": "inv_022",
+        "layout": "modern",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8824,
+        "line_items_matched": "5/5",
+        "seconds": 0.188
+      },
+      {
+        "id": "inv_023",
+        "layout": "compact",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8125,
+        "line_items_matched": "4/4",
+        "seconds": 0.188
+      },
+      {
+        "id": "inv_024",
+        "layout": "european",
+        "scanned": false,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "9/9",
+        "seconds": 0.188
+      },
+      {
+        "id": "scan_01",
+        "layout": "classic",
+        "scanned": true,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "12/12",
+        "seconds": 5.938
+      },
+      {
+        "id": "scan_02",
+        "layout": "modern",
+        "scanned": true,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.9375,
+        "line_items_matched": "2/2",
+        "seconds": 4.171
+      },
+      {
+        "id": "scan_03",
+        "layout": "compact",
+        "scanned": true,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8667,
+        "line_items_matched": "12/12",
+        "seconds": 3.422
+      },
+      {
+        "id": "scan_04",
+        "layout": "european",
+        "scanned": true,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8824,
+        "line_items_matched": "0/7",
+        "seconds": 4.469
+      },
+      {
+        "id": "scan_05",
+        "layout": "classic",
+        "scanned": true,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 1.0,
+        "line_items_matched": "1/1",
+        "seconds": 2.609
+      },
+      {
+        "id": "scan_06",
+        "layout": "modern",
+        "scanned": true,
+        "status": "VALIDATED",
+        "error": null,
+        "field_accuracy": 0.8462,
+        "line_items_matched": "2/2",
+        "seconds": 3.953
+      }
+    ]
+  },
+  "human_correction_rate": {
+    "edited_fields": 0,
+    "extracted_fields": 44,
+    "reviewed_invoices": 1,
+    "rate": 0.0
+  }
+}

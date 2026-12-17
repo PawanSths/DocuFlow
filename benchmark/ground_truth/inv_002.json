@@ -1,0 +1,51 @@
+{
+  "id": "inv_002",
+  "file": "inv_002.pdf",
+  "layout": "modern",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "long",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "INV-2026-99280",
+    "invoice_date": "2026-07-17",
+    "due_date": "2026-08-31",
+    "currency": "EUR",
+    "purchase_order_number": null,
+    "supplier_name": "Hamann KGaA",
+    "supplier_address": "P\u00e4rtzeltweg 99/40, Zeulenroda 83986",
+    "supplier_tax_id": "DE183510422",
+    "supplier_email": "billing@klemm.org",
+    "supplier_phone": null,
+    "buyer_name": "Harrell Ltd",
+    "buyer_address": "2575 Amy Ridge Suite 058, Kelseymouth 78447",
+    "buyer_tax_id": null,
+    "subtotal": "4085.19",
+    "discount": null,
+    "tax_rate": "20.00",
+    "tax_amount": "817.04",
+    "other_charges": null,
+    "total_amount": "4902.23",
+    "amount_due": null,
+    "payment_terms": "Net 45",
+    "bank_details": "Account No: 92634704"
+  },
+  "line_items": [
+    {
+      "description": "On-site support visit",
+      "quantity": "10.00",
+      "unit_price": "296.46",
+      "tax_amount": null,
+      "line_total": "2964.60"
+    },
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "3.00",
+      "unit_price": "373.53",
+      "tax_amount": null,
+      "line_total": "1120.59"
+    }
+  ]
+}

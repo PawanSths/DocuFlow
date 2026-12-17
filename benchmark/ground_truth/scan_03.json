@@ -1,0 +1,121 @@
+{
+  "id": "scan_03",
+  "file": "scan_03.png",
+  "layout": "compact",
+  "scanned": true,
+  "source": "inv_003",
+  "formats": {
+    "date": "long",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "INV-2026-81888",
+    "invoice_date": "2026-05-02",
+    "due_date": "2026-06-01",
+    "currency": "INR",
+    "purchase_order_number": null,
+    "supplier_name": "Bajwa and Sons",
+    "supplier_address": "543, Shroff Path, Hyderabad 447186",
+    "supplier_tax_id": "27AAPF208210051",
+    "supplier_email": "billing@gera-dave.com",
+    "supplier_phone": "+94 669 8743702",
+    "buyer_name": "Gray-Knox",
+    "buyer_address": "31061 Fields Mission Suite 813, North Kyleview 80543",
+    "buyer_tax_id": null,
+    "subtotal": "9687.75",
+    "discount": null,
+    "tax_rate": "0.00",
+    "tax_amount": "0.00",
+    "other_charges": null,
+    "total_amount": "9687.75",
+    "amount_due": null,
+    "payment_terms": null,
+    "bank_details": null
+  },
+  "line_items": [
+    {
+      "description": "Wireless keyboard",
+      "quantity": "7.50",
+      "unit_price": "84.18",
+      "tax_amount": null,
+      "line_total": "631.35"
+    },
+    {
+      "description": "Maintenance contract",
+      "quantity": "3.00",
+      "unit_price": "356.86",
+      "tax_amount": null,
+      "line_total": "1070.58"
+    },
+    {
+      "description": "Maintenance contract",
+      "quantity": "12.00",
+      "unit_price": "5.64",
+      "tax_amount": null,
+      "line_total": "67.68"
+    },
+    {
+      "description": "Wireless keyboard",
+      "quantity": "4.00",
+      "unit_price": "10.94",
+      "tax_amount": null,
+      "line_total": "43.76"
+    },
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "1.00",
+      "unit_price": "298.15",
+      "tax_amount": null,
+      "line_total": "298.15"
+    },
+    {
+      "description": "Office chair",
+      "quantity": "1.00",
+      "unit_price": "160.21",
+      "tax_amount": null,
+      "line_total": "160.21"
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": "1.00",
+      "unit_price": "187.86",
+      "tax_amount": null,
+      "line_total": "187.86"
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": "2.50",
+      "unit_price": "111.21",
+      "tax_amount": null,
+      "line_total": "278.03"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "5.00",
+      "unit_price": "113.29",
+      "tax_amount": null,
+      "line_total": "566.45"
+    },
+    {
+      "description": "Website hosting (monthly)",
+      "quantity": "3.00",
+      "unit_price": "319.76",
+      "tax_amount": null,
+      "line_total": "959.28"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "10.00",
+      "unit_price": "320.60",
+      "tax_amount": null,
+      "line_total": "3206.00"
+    },
+    {
+      "description": "Maintenance contract",
+      "quantity": "20.00",
+      "unit_price": "110.92",
+      "tax_amount": null,
+      "line_total": "2218.40"
+    }
+  ]
+}

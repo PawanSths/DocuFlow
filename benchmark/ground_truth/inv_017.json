@@ -1,0 +1,107 @@
+{
+  "id": "inv_017",
+  "file": "inv_017.pdf",
+  "layout": "classic",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "iso",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "202641483",
+    "invoice_date": "2026-04-13",
+    "due_date": "2026-05-13",
+    "currency": "EUR",
+    "purchase_order_number": "PO-85845",
+    "supplier_name": "Ruppert Neureuther AG & Co. OHG",
+    "supplier_address": "Brigitta-Schuchhardt-Allee 577, Viechtach 68305",
+    "supplier_tax_id": "DE458246625",
+    "supplier_email": "billing@muehle.de",
+    "supplier_phone": "+34 974 4192009",
+    "buyer_name": "Velez, Lopez and Jackson",
+    "buyer_address": "85520 Turner Lodge, Westtown 83961",
+    "buyer_tax_id": "DE883828264",
+    "subtotal": "7022.04",
+    "discount": null,
+    "tax_rate": "5.00",
+    "tax_amount": "351.10",
+    "other_charges": null,
+    "total_amount": "7373.14",
+    "amount_due": null,
+    "payment_terms": "Net 45",
+    "bank_details": "Account No: 82080891"
+  },
+  "line_items": [
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "3.00",
+      "unit_price": "175.28",
+      "tax_amount": null,
+      "line_total": "525.84"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "5.00",
+      "unit_price": "290.12",
+      "tax_amount": null,
+      "line_total": "1450.60"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "10.00",
+      "unit_price": "124.21",
+      "tax_amount": null,
+      "line_total": "1242.10"
+    },
+    {
+      "description": "A4 copier paper, box",
+      "quantity": "1.00",
+      "unit_price": "48.41",
+      "tax_amount": null,
+      "line_total": "48.41"
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": "2.00",
+      "unit_price": "447.02",
+      "tax_amount": null,
+      "line_total": "894.04"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "2.00",
+      "unit_price": "208.74",
+      "tax_amount": null,
+      "line_total": "417.48"
+    },
+    {
+      "description": "Training session",
+      "quantity": "1.00",
+      "unit_price": "80.26",
+      "tax_amount": null,
+      "line_total": "80.26"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "2.50",
+      "unit_price": "280.82",
+      "tax_amount": null,
+      "line_total": "702.05"
+    },
+    {
+      "description": "Wireless keyboard",
+      "quantity": "12.00",
+      "unit_price": "35.33",
+      "tax_amount": null,
+      "line_total": "423.96"
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": "5.00",
+      "unit_price": "247.46",
+      "tax_amount": null,
+      "line_total": "1237.30"
+    }
+  ]
+}

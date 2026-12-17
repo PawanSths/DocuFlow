@@ -1,0 +1,65 @@
+{
+  "id": "inv_023",
+  "file": "inv_023.pdf",
+  "layout": "compact",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "us_long",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "019876",
+    "invoice_date": "2026-06-08",
+    "due_date": null,
+    "currency": "GBP",
+    "purchase_order_number": "PO-5597",
+    "supplier_name": "Burgess Group",
+    "supplier_address": "Studio 34\nSuzanne Bypass, Younghaven N3G 4RJ",
+    "supplier_tax_id": "GB455693891",
+    "supplier_email": null,
+    "supplier_phone": null,
+    "buyer_name": "Powell Ltd",
+    "buyer_address": "112 Higgins Freeway, Douglasberg 26189",
+    "buyer_tax_id": "GB106183158",
+    "subtotal": "5831.78",
+    "discount": null,
+    "tax_rate": "18.00",
+    "tax_amount": "1049.72",
+    "other_charges": "40.00",
+    "total_amount": "6921.50",
+    "amount_due": null,
+    "payment_terms": null,
+    "bank_details": "IBAN: GB70 4806 1213 4748 50"
+  },
+  "line_items": [
+    {
+      "description": "Design workshop",
+      "quantity": "4.00",
+      "unit_price": "98.33",
+      "tax_amount": null,
+      "line_total": "393.32"
+    },
+    {
+      "description": "Training session",
+      "quantity": "4.00",
+      "unit_price": "57.08",
+      "tax_amount": null,
+      "line_total": "228.32"
+    },
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "10.00",
+      "unit_price": "493.22",
+      "tax_amount": null,
+      "line_total": "4932.20"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "1.50",
+      "unit_price": "185.29",
+      "tax_amount": null,
+      "line_total": "277.94"
+    }
+  ]
+}

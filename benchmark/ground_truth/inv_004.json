@@ -1,0 +1,86 @@
+{
+  "id": "inv_004",
+  "file": "inv_004.pdf",
+  "layout": "european",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "dot",
+    "money": "eu"
+  },
+  "fields": {
+    "invoice_number": "202613730",
+    "invoice_date": "2026-03-28",
+    "due_date": "2026-04-11",
+    "currency": "EUR",
+    "purchase_order_number": "PO-75104",
+    "supplier_name": "Haase",
+    "supplier_address": "Bartholom\u00e4us-Weller-Gasse 7657, F\u00fcrstenwalde 38050",
+    "supplier_tax_id": null,
+    "supplier_email": "billing@hofmann.com",
+    "supplier_phone": null,
+    "buyer_name": "Wood-Anthony",
+    "buyer_address": "969 Lisa Loop, Lopezborough 25218",
+    "buyer_tax_id": null,
+    "subtotal": "3255.95",
+    "discount": null,
+    "tax_rate": "0.00",
+    "tax_amount": "0.00",
+    "other_charges": null,
+    "total_amount": "3255.95",
+    "amount_due": "3255.95",
+    "payment_terms": "Net 30",
+    "bank_details": "IBAN: DE49 2907 8313 9171 71"
+  },
+  "line_items": [
+    {
+      "description": "Office chair",
+      "quantity": "1.00",
+      "unit_price": "64.92",
+      "tax_amount": null,
+      "line_total": "64.92"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "1.00",
+      "unit_price": "148.64",
+      "tax_amount": null,
+      "line_total": "148.64"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "5.00",
+      "unit_price": "36.88",
+      "tax_amount": null,
+      "line_total": "184.40"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "2.00",
+      "unit_price": "301.46",
+      "tax_amount": null,
+      "line_total": "602.92"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "3.00",
+      "unit_price": "410.43",
+      "tax_amount": null,
+      "line_total": "1231.29"
+    },
+    {
+      "description": "Cloud storage 1 TB",
+      "quantity": "1.00",
+      "unit_price": "353.13",
+      "tax_amount": null,
+      "line_total": "353.13"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "2.50",
+      "unit_price": "268.26",
+      "tax_amount": null,
+      "line_total": "670.65"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "inv_022",
+  "file": "inv_022.pdf",
+  "layout": "modern",
+  "scanned": false,
+  "source": null,
+  "formats": {
+    "date": "iso",
+    "money": "us"
+  },
+  "fields": {
+    "invoice_number": "GX-27985",
+    "invoice_date": "2026-03-31",
+    "due_date": "2026-04-30",
+    "currency": "INR",
+    "purchase_order_number": "PO-16226",
+    "supplier_name": "Kohli, Vaidya and Wason",
+    "supplier_address": "60, Sane Road, Buxar 205950",
+    "supplier_tax_id": "27AAPF381437638",
+    "supplier_email": "billing@prashad-puri.com",
+    "supplier_phone": null,
+    "buyer_name": "Wilson, Perry and Diaz",
+    "buyer_address": "21319 Lopez Circle, Port Cynthiabury 69581",
+    "buyer_tax_id": null,
+    "subtotal": "16894.36",
+    "discount": null,
+    "tax_rate": "20.00",
+    "tax_amount": "3378.87",
+    "other_charges": null,
+    "total_amount": "20273.23",
+    "amount_due": "20273.23",
+    "payment_terms": null,
+    "bank_details": "Account No: 60702469"
+  },
+  "line_items": [
+    {
+      "description": "Software licence",
+      "quantity": "12.00",
+      "unit_price": "304.05",
+      "tax_amount": null,
+      "line_total": "3648.60"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "20.00",
+      "unit_price": "22.77",
+      "tax_amount": null,
+      "line_total": "455.40"
+    },
+    {
+      "description": "Security audit",
+      "quantity": "10.00",
+      "unit_price": "380.05",
+      "tax_amount": null,
+      "line_total": "3800.50"
+    },
+    {
+      "description": "Wireless keyboard",
+      "quantity": "20.00",
+      "unit_price": "444.26",
+      "tax_amount": null,
+      "line_total": "8885.20"
+    },
+    {
+      "description": "Design workshop",
+      "quantity": "1.00",
+      "unit_price": "104.66",
+      "tax_amount": null,
+      "line_total": "104.66"
+    }
+  ]
+}
